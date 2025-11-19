@@ -1,0 +1,5 @@
+{
+  "name": "GapSpotter",
+  "description": "AI analyst that scans customer reviews to identify profitable product gaps and opportunities.",
+  "requestFramePermissions": []
+}
